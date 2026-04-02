@@ -1,0 +1,150 @@
+Create a clean, modern Habit Tracker Web App with a dark theme and gold accents. The app should be designed for personal productivity, focused on consistency, weekly tracking, and performance comparison.
+
+🎯 APP GOAL:
+Help a user track daily habits for 90 days, compare planned vs actual study time, and maintain consistency with a 6-day work schedule and a different routine on Sundays.
+
+---
+
+📅 STRUCTURE:
+
+1. The app should run on a 90-day tracking system.
+2. Each week has:
+
+   * 6 WORK DAYS (Monday to Saturday)
+   * 1 SUNDAY (different habit set)
+
+---
+
+📌 MAIN FEATURES:
+
+✅ 1. DAILY HABIT TRACKER (CHECKBOX SYSTEM)
+
+* Each habit must have a checkbox (completed / not completed)
+* Show daily progress like: "4/7 habits completed"
+* Show motivational line like: "Stay consistent 🔥"
+
+---
+
+📚 2. WORK DAYS (MON–SAT) HABITS:
+
+Divide into sections:
+
+🔴 CAT STUDY (HIGH PRIORITY)
+
+* DILR (Goal: 1.5 hours)
+* Quants (Goal: 2 hours)
+* VARC (Goal: 1.5 hours)
+
+For each subject:
+
+* Input field for "Actual Time Studied"
+* Show comparison:
+  Example: "1.2 / 1.5 hr completed"
+* Progress bar for each subject
+
+🟡 OTHER HABITS
+
+* Workout (1 hr)
+* Learning AI
+* Reading Book
+* YouTube Video (creation/edit/upload)
+
+Each should have:
+
+* Checkbox
+* Optional notes field
+
+---
+
+📊 3. SUNDAY HABITS (DIFFERENT ROUTINE)
+
+On Sunday, show ONLY these habits:
+
+* Writing YouTube Script
+* Recording Video
+* Reading Book
+* Studying Quants
+
+Each with checkbox tracking
+
+---
+
+📈 4. GOAL vs ACTUAL COMPARISON (VERY IMPORTANT)
+
+Create a section:
+"Study Performance Dashboard"
+
+For each subject:
+
+* Total Goal Time (weekly + overall)
+* Total Actual Time
+* % Completion
+
+Example:
+DILR → Goal: 9 hrs | Actual: 7.5 hrs | 83%
+Quants → Goal: 12 hrs | Actual: 10 hrs | 83%
+
+Also include:
+
+* Weekly comparison
+* Overall 90-day comparison
+
+---
+
+🔥 5. STREAK SYSTEM
+
+* Track daily streaks
+* Show: "🔥 5 Day Streak"
+* Reset if a full day is missed
+
+---
+
+📊 6. WEEKLY OVERVIEW
+
+Display:
+
+* Grid (Mon–Sun)
+* Each habit marked ✅ or ❌
+* Weekly completion % per habit
+
+---
+
+📅 7. DAY SELECTOR
+
+* Allow user to switch between days (Day 1 → Day 90)
+* Highlight current day
+
+---
+
+🎨 UI DESIGN:
+
+* Theme: Dark (#0F0F0F background)
+* Accent: Gold (#FFD700)
+* Text: White + Light Grey
+* Use cards layout
+* Rounded corners
+* Clean minimal interface
+* Progress bars and circular indicators
+
+---
+
+🧠 UX FEATURES:
+
+* Simple and distraction-free
+* Daily focus mode (show only today's habits)
+* Smooth transitions
+* Mobile-friendly design
+
+---
+
+💾 DATA:
+
+* Store data locally (no login required)
+* Save all 90-day progress
+
+---
+
+🏁 OUTPUT:
+
+Build a fully functional responsive web app UI with all these features implemented.
+Make sure the UI is clean, modern, and easy to use daily.
